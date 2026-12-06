@@ -1,6 +1,6 @@
-#include<stdio.h>
+#include <stdio.h>
 
-int main(void){
-    printf("Complete Installing VSCode..!\n");
-    return 0;
+void main() {
+  printf("------------- hello.c -------------\n");
+  printf("Hi, It's my first repository created by VSCode.\n");
 }
